@@ -36,11 +36,11 @@ class A:
             return "ob2 is less than ob1"
 
 
-# Create two objects with values
+
 ob1 = A(10)
 ob2 = A(20)
 
-# Trigger the overloaded < operator
+
 print(ob1 < ob2)
 
 ## Output
